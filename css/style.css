@@ -839,3 +839,89 @@ header{
     line-height:1.7;
 
 }
+/* =====================================
+   CONTACT
+===================================== */
+
+.contact{
+
+    padding:100px 10%;
+    background:#161B22;
+
+}
+
+.contact-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+
+}
+
+.contact-card{
+
+    background:#0D1117;
+    border:1px solid #30363D;
+    border-radius:15px;
+    padding:35px;
+    text-align:center;
+    text-decoration:none;
+    color:var(--white);
+    transition:.35s;
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-10px);
+    border-color:var(--blue);
+    box-shadow:0 15px 35px rgba(88,166,255,.20);
+
+}
+
+.contact-card i{
+
+    font-size:42px;
+    color:var(--blue);
+    margin-bottom:20px;
+
+}
+
+.contact-card p{
+
+    color:var(--gray);
+    margin-top:10px;
+
+}
+/* =====================================
+   FOOTER
+===================================== */
+
+footer{
+
+    background:#0D1117;
+    border-top:1px solid #30363D;
+    padding:40px 10%;
+    text-align:center;
+
+}
+
+.footer-content h3{
+
+    color:var(--blue);
+    margin-bottom:15px;
+
+}
+
+.footer-content p{
+
+    color:var(--gray);
+    margin-bottom:10px;
+
+}
+
+.footer-copy{
+
+    font-size:14px;
+
+}
